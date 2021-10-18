@@ -1,6 +1,10 @@
 ## Max stops per asset
 Assets can be configured with a maximum stop count.
 
+  - Asset: A
+  - Max Stops: 1
+
+
 ## Rate module
 Set unique rating for per-lane distance or capacity/product-driven costs.
 
