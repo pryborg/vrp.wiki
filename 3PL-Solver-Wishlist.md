@@ -6,9 +6,7 @@ Assets can be configured with a maximum stop count.
 
 
 ## Rate module
-Set unique rating for per-lane distance or capacity/product-driven costs.
-
-Weight-breaks: step function for weight-break cost calculations.
+Set unique rating for per-lane distance or capacity/product/asset-driven costs.
 
 Product-capacity example:
   - Asset: A
