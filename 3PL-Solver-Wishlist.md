@@ -1,0 +1,3 @@
+- [ ] Max stops per asset
+- [ ] Rate module
+- [ ] DoT module
